@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1298" viewBox="0 0 1560 1298" role="img" aria-labelledby="title desc"><title id="title">乌贼研究院 · 独立运行时总体架构</title><desc id="desc">院长经办公室表达意图。独立运行时在办公室退出后按已获授权继续工作，协调角色与隔离执行，保存证据。菜单栏小乌贼独立于桌面窗口，急停与恢复无需模型。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#50676b"/></marker></defs>
+<rect x="0" y="0" width="1560" height="1298" rx="0" fill="#f6f5ee" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="32" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="32" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="32" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="37" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="37" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="37" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="37" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="37" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="54" y="42" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="42" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="42" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="42" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="42" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="42" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="84" y="42" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="49" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="54" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="84" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="89" y="47" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="49" y="52" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="54" y="52" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="52" width="5" height="5" rx="0" fill="#ffffff" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="52" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="52" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="52" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="52" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="84" y="52" width="5" height="5" rx="0" fill="#ffffff" stroke="none" stroke-width="1.8"/>
+<rect x="89" y="52" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="49" y="57" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="54" y="57" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="57" width="5" height="5" rx="0" fill="#162f38" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="57" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="57" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="57" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="57" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="84" y="57" width="5" height="5" rx="0" fill="#162f38" stroke="none" stroke-width="1.8"/>
+<rect x="89" y="57" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="54" y="62" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="62" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="62" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="62" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="62" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="62" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="84" y="62" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="67" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="67" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="69" y="67" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="67" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="67" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="49" y="72" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="72" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="72" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="72" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="72" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="89" y="72" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="49" y="77" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="59" y="77" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="79" y="77" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="89" y="77" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="44" y="82" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="64" y="82" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="74" y="82" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="94" y="82" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<text x="124" y="76" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#162f38">乌贼研究院</text>
+<path d="M365 41V81" fill="none" stroke="#bcc8c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="395" y="75" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="600" text-anchor="start" fill="#162f38">总体架构   ·   独立运行时</text>
+<text x="1270" y="70" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#405963">目标架构   /   尚未集成</text>
+<rect x="1300" y="35" width="212" height="52" rx="26" fill="#162f38" stroke="none" stroke-width="1.8"/>
+<text x="1406" y="70" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#ffffff">设计稿   03</text>
+<rect x="48" y="120" width="408" height="175" rx="18" fill="#fffaf0" stroke="#d6c7a4" stroke-width="1.8"/>
+<text x="74" y="157" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#97511f">人  /  最终裁决</text>
+<text x="74" y="197" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#162f38">院长</text>
+<text x="74" y="237" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#405963">「今晚只做预览，明早我来验收。」</text>
+<text x="74" y="271" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#405963">定目标、给授权、看证据、做决定</text>
+<rect x="576" y="120" width="408" height="175" rx="18" fill="#e2f2ef" stroke="#96c6bd" stroke-width="1.8"/>
+<text x="602" y="157" font-family="Menlo, monospace" font-size="20" font-weight="600" text-anchor="start" fill="#006c69">squid-office</text>
+<text x="602" y="197" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#162f38">像素办公室</text>
+<text x="602" y="237" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#405963">对话、实验室、任务进度与预览</text>
+<text x="602" y="271" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#405963">可随时退出，重连后查看原任务</text>
+<text x="516" y="172" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#405963">对话授权</text>
+<path d="M460 183h111" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<text x="516" y="243" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#405963">呈现结果</text>
+<path d="M572 254h-111" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<rect x="1104" y="120" width="408" height="175" rx="18" fill="#ffede4" stroke="#e7b19e" stroke-width="1.8"/>
+<text x="1130" y="157" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#ab4233">macOS  /  独立于办公室窗口</text>
+<text x="1130" y="197" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#ab4233">菜单栏小乌贼</text>
+<g transform="translate(1442,166) scale(.66)">
+<rect x="20" y="0" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="0" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="0" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="5" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="5" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="5" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="5" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="5" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="10" y="10" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="10" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="10" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="10" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="10" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="10" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="40" y="10" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="5" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="10" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="40" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="45" y="15" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="5" y="20" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="10" y="20" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="20" width="5" height="5" rx="0" fill="#ffffff" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="20" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="20" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="20" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="20" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="40" y="20" width="5" height="5" rx="0" fill="#ffffff" stroke="none" stroke-width="1.8"/>
+<rect x="45" y="20" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="5" y="25" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="10" y="25" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="25" width="5" height="5" rx="0" fill="#162f38" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="25" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="25" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="25" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="25" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="40" y="25" width="5" height="5" rx="0" fill="#162f38" stroke="none" stroke-width="1.8"/>
+<rect x="45" y="25" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="10" y="30" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="30" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="30" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="30" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="30" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="30" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="40" y="30" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="35" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="35" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="25" y="35" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="35" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="35" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="5" y="40" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="40" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="40" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="40" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="40" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="45" y="40" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="5" y="45" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="15" y="45" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="35" y="45" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="45" y="45" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="0" y="50" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="20" y="50" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="30" y="50" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+<rect x="50" y="50" width="5" height="5" rx="0" fill="#df6548" stroke="none" stroke-width="1.8"/>
+</g>
+<text x="1130" y="237" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#405963">查状态与用量 · 进入办公室</text>
+<text x="1130" y="271" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#405963">暂停研究院 · 紧急停工 · 关闭研究院</text>
+<text x="1044" y="216" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#405963">打开</text>
+<path d="M1100 227h-111" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<path d="M48 350H405" fill="none" stroke="#9daaa6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="7 7"/>
+<path d="M1280 300V399" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<path d="M1336 399V300" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<text x="1260" y="358" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#405963">停工控制</text>
+<text x="1356" y="358" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#405963">状态与回执</text>
+<path d="M658 300V399" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<path d="M902 399V300" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<text x="636" y="358" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="end" fill="#405963">请求与确认</text>
+<text x="924" y="358" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="500" text-anchor="start" fill="#405963">进度与回执</text>
+<text x="780" y="345" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#162f38">本机进程间通信</text>
+<text x="780" y="373" font-family="Menlo, monospace" font-size="16" font-weight="400" text-anchor="middle" fill="#405963">Unix Domain Socket</text>
+<rect x="48" y="405" width="1464" height="288" rx="22" fill="#103e42" stroke="none" stroke-width="1.8"/>
+<text x="82" y="455" font-family="Menlo, monospace" font-size="30" font-weight="700" text-anchor="start" fill="#99e9d4">squid-runtime</text>
+<path d="M350 427V462" fill="none" stroke="#447174" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="376" y="455" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#ffffff">研究院运行时</text>
+<rect x="1200" y="424" width="278" height="47" rx="24" fill="#215657" stroke="none" stroke-width="1.8"/>
+<circle cx="1227" cy="447" r="6" fill="#9ce8c4"/>
+<text x="1250" y="455" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#dcf1ee">独立后台进程 · 常驻</text>
+<text x="82" y="505" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#dcf1ee">Office 退出后，已获授权的工作继续。遇到超出范围、预算不足或需要拍板的事项，暂停相应操作。</text>
+<path d="M82 530H1478" fill="none" stroke="#447174" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="82" y="578" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="start" fill="#99e9d4">时钟与事件</text>
+<text x="82" y="616" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">接收请求、定时唤醒员工</text>
+<text x="82" y="650" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">处理回执，重启后核对进度</text>
+<path d="M415 554v109" fill="none" stroke="#447174" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="439" y="578" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="start" fill="#99e9d4">授权与预算</text>
+<text x="439" y="616" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">核对工作区、版本和范围</text>
+<text x="439" y="650" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">按委托分配权限与额度</text>
+<path d="M772 554v109" fill="none" stroke="#447174" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="796" y="578" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="start" fill="#99e9d4">调度与进程监管</text>
+<text x="796" y="616" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">分配 Worker，协调独立复验</text>
+<text x="796" y="650" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">关停时通知、核实退出与回收</text>
+<path d="M1129 554v109" fill="none" stroke="#447174" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="1153" y="578" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" text-anchor="start" fill="#99e9d4">工作记录 · SQLite</text>
+<text x="1153" y="616" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">保存授权、任务状态与证据</text>
+<text x="1153" y="650" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#ffffff">按版本核验，批准后才可升级</text>
+<path d="M247 698v86" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<path d="M301 784v-86" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<text x="231" y="747" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#405963">授权上下文</text>
+<text x="317" y="747" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#405963">回复与提议</text>
+<path d="M753 698v86" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<path d="M807 784v-86" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<text x="737" y="747" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#405963">按需调用</text>
+<text x="823" y="747" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#405963">输出与用量</text>
+<path d="M1259 698v86" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<path d="M1313 784v-86" fill="none" stroke="#50676b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="none"/>
+<text x="1243" y="747" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#405963">获准任务</text>
+<text x="1329" y="747" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#405963">执行回执</text>
+<rect x="48" y="790" width="452" height="241" rx="18" fill="#f0ecfa" stroke="#c6bce0" stroke-width="1.8"/>
+<text x="74" y="827" font-family="Menlo, monospace" font-size="20" font-weight="600" text-anchor="start" fill="#5a4897">squid-mind</text>
+<text x="74" y="872" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#5a4897">角色与长期记忆</text>
+<path d="M74 893h400" fill="none" stroke="#c6bce0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="74" y="930" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">知墨提议分工，拾遗整理获准的记忆</text>
+<text x="74" y="967" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">角色按需唤醒，经运行时交接工作</text>
+<text x="74" y="1004" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">《墨迹》留存观点，记忆不能授予权限</text>
+<rect x="554" y="790" width="452" height="241" rx="18" fill="#e2f2ef" stroke="#96c6bd" stroke-width="1.8"/>
+<text x="580" y="827" font-family="Menlo, monospace" font-size="20" font-weight="600" text-anchor="start" fill="#006c69">squid-runtime  /  provider</text>
+<text x="580" y="872" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#006c69">模型适配与调用</text>
+<path d="M580 893h400" fill="none" stroke="#96c6bd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="580" y="930" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">首版通过 API Key 接入 DeepSeek</text>
+<text x="580" y="967" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">运行时保管密钥、控制上下文与用量</text>
+<text x="580" y="1004" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">仅传递获准内容，模型无权批准任务</text>
+<rect x="1060" y="790" width="452" height="241" rx="18" fill="#fff0df" stroke="#e0bb93" stroke-width="1.8"/>
+<text x="1086" y="827" font-family="Menlo, monospace" font-size="20" font-weight="600" text-anchor="start" fill="#97511f">squid-sandbox</text>
+<text x="1086" y="872" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#97511f">隔离执行</text>
+<path d="M1086 893h400" fill="none" stroke="#e0bb93" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="1086" y="930" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">研发与复验分开，核对同一候选版本</text>
+<text x="1086" y="967" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">只操作获准副本，限制访问与执行</text>
+<text x="1086" y="1004" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#162f38">失联时停止执行，留存回收证据</text>
+<rect x="48" y="1064" width="1464" height="119" rx="16" fill="#fce8df" stroke="#e0b8ab" stroke-width="1.8"/>
+<path d="M81 1115L94 1102H112L125 1115V1134L112 1147H94L81 1134Z" fill="none" stroke="#ab4233" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<rect x="96" y="1117" width="14" height="14" rx="1" fill="#ab4233" stroke="none" stroke-width="1.8"/>
+<text x="149" y="1118" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#ab4233">独立安全入口</text>
+<text x="149" y="1151" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" text-anchor="start" fill="#ab4233">无需对话或模型</text>
+<path d="M384 1085V1162" fill="none" stroke="#ddb0a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="426" y="1118" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162f38">紧急停工</text>
+<text x="426" y="1151" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#405963">停止派工，请求中止在途任务并显示实际结果</text>
+<path d="M957 1085V1162" fill="none" stroke="#ddb0a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="none"/>
+<text x="996" y="1118" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#162f38">故障恢复</text>
+<text x="996" y="1151" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#405963">应用外回退至已知可用版本，不能批准升级</text>
+<rect x="48" y="1208" width="1464" height="66" rx="13" fill="#e8eae3" stroke="none" stroke-width="1.8"/>
+<text x="77" y="1249" font-family="Menlo, monospace" font-size="23" font-weight="700" text-anchor="start" fill="#162f38">squid-institute</text>
+<text x="353" y="1249" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="start" fill="#405963">研究院总部  /  愿景、设计哲学与架构决策</text>
+<text x="1477" y="1249" font-family="PingFang SC, Heiti SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#405963">文档仓库 · 不参与运行</text>
+</svg>
