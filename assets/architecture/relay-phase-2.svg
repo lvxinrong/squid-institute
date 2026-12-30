@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1190" viewBox="0 0 1560 1190" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" role="img" aria-labelledby="name desc">
+<title id="name">乌贼研究院 · Relay 二期研究架构</title>
+<desc id="desc">Relay 内部由 Manager 协调、Delegator 调度、Core 与适配器负责双向通信。用户注册已启动的宿主工作区，按任务创建并绑定可见会话。两个工作树上的 Worker 分别接收本轮契约和材料，私人会话不参与。</desc>
+<rect x="0" y="0" width="1560" height="1190" rx="0" fill="#f4f6f7" stroke="none" stroke-width="2" />
+<g id="masthead">
+<path d="M64 32h5v5h-5ZM69 32h5v5h-5ZM74 32h5v5h-5ZM59 37h5v5h-5ZM64 37h5v5h-5ZM69 37h5v5h-5ZM74 37h5v5h-5ZM79 37h5v5h-5ZM54 42h5v5h-5ZM59 42h5v5h-5ZM64 42h5v5h-5ZM69 42h5v5h-5ZM74 42h5v5h-5ZM79 42h5v5h-5ZM84 42h5v5h-5ZM49 47h5v5h-5ZM54 47h5v5h-5ZM59 47h5v5h-5ZM64 47h5v5h-5ZM69 47h5v5h-5ZM74 47h5v5h-5ZM79 47h5v5h-5ZM84 47h5v5h-5ZM89 47h5v5h-5ZM49 52h5v5h-5ZM54 52h5v5h-5ZM59 52h5v5h-5ZM64 52h5v5h-5ZM69 52h5v5h-5ZM74 52h5v5h-5ZM79 52h5v5h-5ZM84 52h5v5h-5ZM89 52h5v5h-5ZM49 57h5v5h-5ZM54 57h5v5h-5ZM59 57h5v5h-5ZM64 57h5v5h-5ZM69 57h5v5h-5ZM74 57h5v5h-5ZM79 57h5v5h-5ZM84 57h5v5h-5ZM89 57h5v5h-5ZM54 62h5v5h-5ZM59 62h5v5h-5ZM64 62h5v5h-5ZM69 62h5v5h-5ZM74 62h5v5h-5ZM79 62h5v5h-5ZM84 62h5v5h-5ZM59 67h5v5h-5ZM64 67h5v5h-5ZM69 67h5v5h-5ZM74 67h5v5h-5ZM79 67h5v5h-5ZM49 72h5v5h-5ZM59 72h5v5h-5ZM64 72h5v5h-5ZM74 72h5v5h-5ZM79 72h5v5h-5ZM89 72h5v5h-5ZM49 77h5v5h-5ZM59 77h5v5h-5ZM79 77h5v5h-5ZM89 77h5v5h-5ZM44 82h5v5h-5ZM64 82h5v5h-5ZM74 82h5v5h-5ZM94 82h5v5h-5Z" fill="#df6548" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M59 52h5v5h-5ZM84 52h5v5h-5Z" fill="#fff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M59 57h5v5h-5ZM84 57h5v5h-5Z" fill="#162f38" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="121" y="76" font-size="43" font-weight="700" fill="#142e45" text-anchor="start">乌贼研究院</text>
+<path d="M364 39V82" fill="none" stroke="#b6c4cd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="394" y="74" font-size="37" font-weight="700" fill="#142e45" text-anchor="start">Relay 二期研究架构</text>
+<path d="M988 42v22" fill="none" stroke="#066c65" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M980 61h16l-8 14Z" fill="#066c65" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1008" y="68" font-size="23" font-weight="600" fill="#066c65" text-anchor="start">派发</text>
+<path d="M1100 76v-22" fill="none" stroke="#a54c20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M1092 57h16l-8 -14Z" fill="#a54c20" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1120" y="68" font-size="23" font-weight="600" fill="#a54c20" text-anchor="start">回传</text>
+<rect x="1232" y="34" width="278" height="51" rx="25" fill="#ebe7f4" stroke="none" stroke-width="2" />
+<text x="1371" y="68" font-size="23" font-weight="600" fill="#69479a" text-anchor="middle">研究设想  ·  尚未立项</text>
+</g>
+<g id="relay">
+<g id="management">
+<rect x="48" y="122" width="920" height="590" rx="26" fill="#eaeff7" stroke="#95aac3" stroke-width="2" />
+<text x="78" y="167" font-size="33" font-weight="700" fill="#142e45" text-anchor="start">Relay</text>
+<text x="938" y="167" font-size="23" font-weight="500" fill="#465f76" text-anchor="end">一个工作区  ·  一个 Manager</text>
+<rect x="74" y="190" width="868" height="124" rx="16" fill="#fff" stroke="#cfdde7" stroke-width="2" />
+<rect x="96" y="216" width="72" height="72" rx="18" fill="#e5effb" stroke="none" stroke-width="2" />
+<g transform="translate(108 228) scale(1)">
+<path d="M7 34L17 7L44 17L34 44Z M20 30L24 21L33 17L29 27Z" fill="none" stroke="#19548f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="190" y="246" font-size="30" font-weight="700" fill="#19548f" text-anchor="start">Manager</text>
+<text x="190" y="281" font-size="22" font-weight="500" fill="#465f76" text-anchor="start">协调者</text>
+<path d="M364 216v72" fill="none" stroke="#d4dfe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="394" y="243" font-size="28" font-weight="700" fill="#142e45" text-anchor="start">定策略、拆任务、做验收</text>
+<text x="394" y="282" font-size="23" font-weight="500" fill="#465f76" text-anchor="start">划清依赖、接口归属和可写范围</text>
+<path d="M264 315v48" fill="none" stroke="#066c65" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M256 360h16l-8 14Z" fill="#066c65" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744 375v-48" fill="none" stroke="#a54c20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M736 330h16l-8 -14Z" fill="#a54c20" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="284" y="353" font-size="22" font-weight="600" fill="#066c65" text-anchor="start">任务契约</text>
+<text x="724" y="353" font-size="22" font-weight="600" fill="#a54c20" text-anchor="end">冲突与验收证据</text>
+<rect x="74" y="376" width="868" height="124" rx="16" fill="#fff" stroke="#cfdde7" stroke-width="2" />
+<rect x="96" y="402" width="72" height="72" rx="18" fill="#dff4ef" stroke="none" stroke-width="2" />
+<g transform="translate(108 414) scale(1)">
+<path d="M7 11H17V21H7Z M34 4H44V14H34Z M34 34H44V44H34Z M17 16H25V9H34 M25 16V39H34" fill="none" stroke="#066c65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="190" y="432" font-size="30" font-weight="700" fill="#066c65" text-anchor="start">Delegator</text>
+<text x="190" y="467" font-size="22" font-weight="500" fill="#465f76" text-anchor="start">调度者</text>
+<path d="M364 402v72" fill="none" stroke="#d4dfe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="394" y="429" font-size="28" font-weight="700" fill="#142e45" text-anchor="start">选模型、选工位、定派发时机</text>
+<text x="394" y="468" font-size="23" font-weight="500" fill="#465f76" text-anchor="start">先核对授权和占用，再按任务匹配能力</text>
+</g>
+<g id="transport">
+<path d="M264 501v48" fill="none" stroke="#066c65" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M256 546h16l-8 14Z" fill="#066c65" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744 561v-48" fill="none" stroke="#a54c20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M736 516h16l-8 -14Z" fill="#a54c20" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="284" y="539" font-size="22" font-weight="600" fill="#066c65" text-anchor="start">派发决定</text>
+<text x="724" y="539" font-size="22" font-weight="600" fill="#a54c20" text-anchor="end">状态与交付</text>
+<rect x="74" y="562" width="868" height="124" rx="16" fill="#142f46" stroke="none" stroke-width="2" />
+<g transform="translate(105 597) scale(1.08)">
+<path d="M4 10H44V38H4Z M5 11L24 26L43 11 M5 37L18 22 M43 37L30 22" fill="none" stroke="#d1bcfc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="190" y="615" font-size="31" font-weight="700" fill="#fff" text-anchor="start">Core</text>
+<text x="190" y="651" font-size="22" font-weight="500" fill="#d5e1ec" text-anchor="start">与适配器</text>
+<path d="M364 587V659" fill="none" stroke="#466177" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="394" y="615" font-size="28" font-weight="600" fill="#fff" text-anchor="start">校验绑定、准确投递、完整收件</text>
+<text x="394" y="653" font-size="23" font-weight="500" fill="#c9dbe9" text-anchor="start">不选择执行者，不评价成果</text>
+</g>
+</g>
+<g id="host-link">
+<path d="M264 687v88" fill="none" stroke="#066c65" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M256 772h16l-8 14Z" fill="#066c65" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M744 787v-88" fill="none" stroke="#a54c20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M736 702h16l-8 -14Z" fill="#a54c20" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="284" y="745" font-size="22" font-weight="600" fill="#066c65" text-anchor="start">建会话与投递</text>
+<text x="724" y="745" font-size="22" font-weight="600" fill="#a54c20" text-anchor="end">原始交付</text>
+</g>
+<g id="registered-host">
+<rect x="48" y="788" width="920" height="318" rx="24" fill="#e6f3ef" stroke="#a6d0c7" stroke-width="2" />
+<g transform="translate(79 810) scale(0.87)">
+<path d="M3 7H45V35H3Z M15 43H33 M24 35V42 M13 17L18 21L13 25 M24 26H32" fill="none" stroke="#066c65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="137" y="843" font-size="29" font-weight="700" fill="#066c65" text-anchor="start">已注册的宿主工作区</text>
+<text x="939" y="841" font-size="23" font-weight="500" fill="#465f76" text-anchor="end">外部宿主  ·  Kimi Code 示例</text>
+<text x="79" y="890" font-size="25" font-weight="600" fill="#142e45" text-anchor="start">按需新建可见会话　→　核对工作树与权限　→　绑定后接单</text>
+<rect x="76" y="918" width="272" height="160" rx="16" fill="#fff" stroke="#a6d0c7" stroke-width="2" />
+<g transform="translate(96 939) scale(0.73)">
+<path d="M4 7H44V41H4Z M5 16H42 M12 11H13 M20 11H21 M14 23L20 28L14 33 M25 33H34" fill="none" stroke="#066c65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="144" y="967" font-size="26" font-weight="700" fill="#066c65" text-anchor="start">Worker A</text>
+<text x="99" y="1013" font-size="24" font-weight="600" fill="#142e45" text-anchor="start">会话 A  ·  工作树 A</text>
+<text x="99" y="1050" font-size="22" font-weight="500" fill="#465f76" text-anchor="start">实现通信模块</text>
+<rect x="372" y="918" width="272" height="160" rx="16" fill="#fff" stroke="#a6d0c7" stroke-width="2" />
+<g transform="translate(392 939) scale(0.73)">
+<path d="M4 7H44V41H4Z M5 16H42 M12 11H13 M20 11H21 M14 23L20 28L14 33 M25 33H34" fill="none" stroke="#066c65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="440" y="967" font-size="26" font-weight="700" fill="#066c65" text-anchor="start">Worker B</text>
+<text x="395" y="1013" font-size="24" font-weight="600" fill="#142e45" text-anchor="start">会话 B  ·  工作树 B</text>
+<text x="395" y="1050" font-size="22" font-weight="500" fill="#465f76" text-anchor="start">独立只读审查</text>
+<rect x="668" y="918" width="272" height="160" rx="16" fill="#f3f6f6" stroke="#afc0c5" stroke-width="2" stroke-dasharray="8 7"/>
+<g transform="translate(688 939) scale(0.73)">
+<path d="M9 21H39V43H9Z M15 21V14A9 9 0 0 1 33 14V21 M24 30V35" fill="none" stroke="#465f76" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="736" y="967" font-size="26" font-weight="700" fill="#465f76" text-anchor="start">私人会话</text>
+<text x="691" y="1013" font-size="24" font-weight="600" fill="#142e45" text-anchor="start">已有或自行新建</text>
+<text x="691" y="1050" font-size="22" font-weight="500" fill="#465f76" text-anchor="start">不绑定，不注入</text>
+</g>
+<g id="context">
+<rect x="1008" y="122" width="502" height="984" rx="24" fill="#fff" stroke="#c8d6df" stroke-width="2" />
+<text x="1044" y="174" font-size="31" font-weight="700" fill="#142e45" text-anchor="start">每一层看什么</text>
+<path d="M1044 197H1474" fill="none" stroke="#c8d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1044" y="246" font-size="23" font-weight="700" fill="#19548f" text-anchor="start">01</text>
+<text x="1097" y="246" font-size="26" font-weight="700" fill="#19548f" text-anchor="start">规划与验收</text>
+<text x="1044" y="291" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">看任务依赖、交付和待裁决冲突。</text>
+<text x="1044" y="328" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">工位忙碌由调度者跟踪，</text>
+<text x="1044" y="365" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">公共契约有分歧就上报裁决。</text>
+<path d="M1044 399H1474" fill="none" stroke="#c8d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1044" y="448" font-size="23" font-weight="700" fill="#066c65" text-anchor="start">02</text>
+<text x="1097" y="448" font-size="26" font-weight="700" fill="#066c65" text-anchor="start">资源与取舍</text>
+<text x="1044" y="493" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">模型擅长什么，Agent 能做什么？</text>
+<text x="1044" y="530" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">结合工具权限、上下文、可用额度</text>
+<text x="1044" y="567" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">和等待时间，为本次任务选人。</text>
+<path d="M1044 601H1474" fill="none" stroke="#c8d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1044" y="650" font-size="23" font-weight="700" fill="#69479a" text-anchor="start">03</text>
+<text x="1097" y="650" font-size="26" font-weight="700" fill="#69479a" text-anchor="start">通信与追溯</text>
+<text x="1044" y="695" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">按工作区、绑定和轮次核对收件。</text>
+<text x="1044" y="732" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">保留原始交付，供授权方按需查阅。</text>
+<text x="1044" y="769" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">收到答复不代表验收通过。</text>
+<path d="M1044 803H1474" fill="none" stroke="#c8d6df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1044" y="852" font-size="23" font-weight="700" fill="#066c65" text-anchor="start">04</text>
+<text x="1097" y="852" font-size="26" font-weight="700" fill="#066c65" text-anchor="start">执行与隔离</text>
+<text x="1044" y="897" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">只带当前层契约和必要材料。</text>
+<text x="1044" y="934" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">审查者读原始需求和指定版本，</text>
+<text x="1044" y="971" font-size="23" font-weight="500" fill="#142e45" text-anchor="start">不带入开发者自评或未来任务。</text>
+<rect x="1036" y="1003" width="446" height="73" rx="12" fill="#eaf3f1" stroke="none" stroke-width="2" />
+<g transform="translate(1052 1022) scale(0.72)">
+<path d="M24 3L42 10V23Q41 38 24 45Q7 38 6 23V10Z M15 23L21 29L34 16" fill="none" stroke="#066c65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="1101" y="1049" font-size="23" font-weight="600" fill="#066c65" text-anchor="start">会话隔离与文件隔离分别验证</text>
+</g>
+<text x="49" y="1159" font-size="23" font-weight="600" fill="#465f76" text-anchor="start">同一会话串行  ·  不同会话按约束并行  ·  Worker 之间不互通</text>
+<text x="1510" y="1159" font-size="20" font-weight="600" fill="#465f76" text-anchor="end">SQUID INSTITUTE     /     RELAY  02</text>
+</svg>
